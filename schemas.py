@@ -1,3 +1,5 @@
+from datetime import datetime         
+
 from pydantic import BaseModel, ConfigDict, Field
 
 class PostBase(BaseModel):
@@ -10,11 +12,10 @@ class PostCreate(PostBase):
     pass 
 
     
-
 class PostResponse(PostBase):
     model_config = ConfigDict(from_attributes=True)
-    id:int
-    date_posted: str
+    id: int
+    date_posted: datetime               # ← was str
 
 
 
