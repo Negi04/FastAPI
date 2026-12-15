@@ -1,0 +1,12 @@
+[
+  {"id": 1, "name": "Abhinav Singh Negi", "email": "negiabhinav05@gmail.com", "age": 21, "city": "Delhi", "role": "Backend Developer", "is_active": true},
+  {"id": 2, "name": "Priya Verma", "email": "priya.verma@example.com", "age": 27, "city": "Mumbai", "role": "Frontend Developer", "is_active": true},
+  {"id": 3, "name": "Rohan Gupta", "email": "rohan.gupta@example.com", "age": 31, "city": "Bengaluru", "role": "Data Scientist", "is_active": false},
+  {"id": 4, "name": "Sneha Iyer", "email": "sneha.iyer@example.com", "age": 22, "city": "Chennai", "role": "Intern", "is_active": true},
+  {"id": 5, "name": "Karan Mehta", "email": "karan.mehta@example.com", "age": 29, "city": "Pune", "role": "DevOps Engineer", "is_active": true},
+  {"id": 6, "name": "Ananya Singh", "email": "ananya.singh@example.com", "age": 26, "city": "Dehradun", "role": "QA Engineer", "is_active": false},
+  {"id": 7, "name": "Vikram Rao", "email": "vikram.rao@example.com", "age": 35, "city": "Hyderabad", "role": "Engineering Manager", "is_active": true},
+  {"id": 8, "name": "Meera Nair", "email": "meera.nair@example.com", "age": 28, "city": "Kochi", "role": "Full Stack Developer", "is_active": true},
+  {"id": 9, "name": "Arjun Patel", "email": "arjun.patel@example.com", "age": 23, "city": "Ahmedabad", "role": "Backend Developer", "is_active": true},
+  {"id": 10, "name": "Ishita Kapoor", "email": "ishita.kapoor@example.com", "age": 30, "city": "Jaipur", "role": "Product Designer", "is_active": false}
+]
